@@ -16,11 +16,11 @@ Welcome to the Imaging sub-system GitHub Wiki! This page serves as a central hub
 
 ## Introduction
 
-Welcome to Imaging, the integral computer vision subsystem that empowers our UAV (Unmanned Aerial Vehicle) with advanced perception capabilities. In the realm of SUAS (Student Unmanned Aerial Systems) competition, we play a pivotal role, engaging in a thrilling challenge that demands precision and innovation – the payload delivery task.
+Welcome to Imaging, the integral computer vision subsystem that empowers our UAV (Unmanned Aerial Vehicle) with advanced perception capabilities. In the [SUAS (Student Unmanned Aerial Systems) competition](https://suas-competition.org/), we play a pivotal role, engaging in a thrilling challenge that demands precision and innovation – the payload delivery task.
 
 ## Team Overview
 
-Welcome to Imaging, the computer vision subsystem responsible for the UAV's perception capabilities. In SUAS, our competition, we compete against other teams in a payload delievery task. Specifcally we will be given a set of waypoints to fly which will then lead into a specified area containing the targets. In addition to the waypoints teams are also given specific target identifiers which are characteristics unique to each target. Here are the rules for more details regarding this. Almost all of the competition scoring is based on the ability to locate your targets and successfully deliever its associated payload to that target without damage or safety concerns. 
+Welcome to Imaging, the computer vision subsystem responsible for the UAV's perception capabilities. In SUAS, our competition, we compete against other teams in a payload delievery task. Specifcally we will be given a set of waypoints to fly which will then lead into a specified area containing the targets. In addition to the waypoints, teams are also given specific target identifiers which are characteristics unique to each target. Here are the [SUAS 2024 rules](https://static1.squarespace.com/static/5d554e14aaa5e300011a4844/t/65037985fd52061081866123/1694726534579/suas-2023-rules.pdf) for more details regarding this. Almost all of the competition scoring is based on the ability to locate your targets and successfully deliever its associated payload to that target without damage or safety concerns. 
 
 <img src="https://cdn.discordapp.com/attachments/862012350307631104/1100965508003680338/det0.jpg" style=" width:1280px ; height:720px"  >
 
